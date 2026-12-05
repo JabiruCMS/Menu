@@ -22,9 +22,9 @@
     "source": "https://github.com/AsgardCms/Menu"
   },
   "require": {
-    "composer/installers": "~1.0",
-    "jabirucms/laravel-menus": "dev-master",
-    "typicms/nestablecollection": "^1.1"
+    "composer/installers": "^2.0",
+    "jabirucms/laravel-menus": "dev-L13",
+    "typicms/nestablecollection": "^6.0"
   },
   "require-dev": {
     "phpunit/phpunit": "~7.0",
