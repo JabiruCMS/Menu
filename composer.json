@@ -23,7 +23,7 @@
   },
   "require": {
     "composer/installers": "^2.0",
-    "jabirucms/laravel-menus": "dev-L13",
+    "jabirucms/laravel-menus": "dev-master",
     "typicms/nestablecollection": "^6.0"
   },
   "require-dev": {
@@ -40,11 +40,6 @@
     "psr-4": {
       "Modules\\Menu\\": ".",
       "Modules\\": "Modules/"
-    }
-  },
-  "extra": {
-    "branch-alias": {
-      "dev-master": "4.0.x-dev"
     }
   },
   "minimum-stability": "dev",
