@@ -1,6 +1,6 @@
 # Menu Module
 
-## v13.1 (unreleased)
+## v13.1 (2026-12-30)
  * [FEATURE] the module holds its own translation strings, with Czech added; update together with the Translation module v13.2, which no longer carries them
 
 ## v13.0 (2026-12-06)
